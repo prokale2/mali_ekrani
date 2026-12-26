@@ -24,13 +24,13 @@ http://edge02.cdn.omxx.net/live/rs/rs/unit/rts_zivot/index.m3u8
 #EXTINF:-1 tvg-id="RTL.hr" tvg-name="" tvg-logo="https://cdn-0.tvprofil.com/cdn/400x200/4/img/kanali-logo/RTL_HR_logo_v2.png"; group-title="Hrvatska",Rtl Televizija
 http://23.88.66.93/RTL_Televizija/index.m3u8
 #EXTINF:-1 tvg-id="HRT1.rs" tvg-name="HTV1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1f/HRT1-logo.png"; group-title="Hrvatska",Hrt 1
-http://iptvgo.cc:80/De123/De123/852104
+http://edge02.cdn.omxx.net/live/hr/hr/unit/hrt_1_hd/index.m3u8
 #EXTINF:-1 tvg-id="HRT2.rs" tvg-name="HTV2" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/239c1863d4a52a75f23270d06046a1b2.png"; group-title="Hrvatska",Hrt 2
-http://iptvgo.cc:80/De123/De123/852097
+http://edge02.cdn.omxx.net/live/hr/hr/unit/hrt_2_hd/index.m3u8
 #EXTINF:-1 tvg-id="HRT3.bh" tvg-name="HTV3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNnrV--gn9fkgy_f_ZUZAHGlB_NrmlCD5x2w&s"; group-title="Hrvatska",Hrt 3
-http://45.82.88.87:15153/udp/237.40.1.9:5000
+http://edge02.cdn.omxx.net/live/hr/hr/unit/hrt_3_hd/index.m3u8
 #EXTINF:-1 tvg-id="HRT5.rs" tvg-name="htv5.hr" tvg-logo="https://tvprofil.com/img/kanali-logo/HRTInt_HR_logo.png?1736931148"; group-title="Hrvatska",Hrt Int
-http://sultanios.alwaysdata.net/vavo.php?ID=2758437799
+http://edge02.cdn.omxx.net/live/hr/hr/unit/hrt_international_hd/index.m3u8
 #EXTINF:-1 tvg-id="SUPER" tvg-name="TV" tvg-logo="http://live.nettv.pro/icons/supertvmedia.png"; group-title="BOSNA",Super Tv
 https://live.probaj.net/live/mirtv/index.m3u8
 #EXTINF:-1 tvg-id="Televizija5.ba",Televizija 5 
